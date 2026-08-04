@@ -1,7 +1,9 @@
 ---
-description: Create a browser login profile for authenticated crawls
+name: profile
+description: Create a browser login profile for authenticated Browsertrix crawls. Part of the btrix crawl console.
 argument-hint: <start-url> [profile-name]
 allowed-tools: Bash(bash *scripts/create-profile.sh*)
+disable-model-invocation: true
 ---
 Help the user create a reusable browser **login profile** for crawling a site
 that's behind a login.
@@ -18,7 +20,7 @@ profile-creation browser and guide the user; *they* log in by hand.
 3. Tell the user to: open http://localhost:6080, log in manually, then use the
    on-screen control to save the profile.
 4. Explain how to use it: add `profile: /crawls/profiles/<name>.tar.gz` to a crawl
-   config (the crawler mounts the current dir at `/crawls/`), then `/crawl`.
+   config (the crawler mounts the current dir at `/crawls/`), then `/btrix:run`.
 5. Remind them that `profiles/*.tar.gz` hold session cookies (credentials), should
    be git-ignored, and must never be committed.
 

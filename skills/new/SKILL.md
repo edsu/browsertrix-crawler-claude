@@ -1,7 +1,9 @@
 ---
-description: Scaffold a new crawl config (config/<name>.yaml) in the current directory
+name: new
+description: Scaffold a new Browsertrix crawl config (config/<name>.yaml) in the current directory. Part of the btrix crawl console.
 argument-hint: <name> <seed-url>
 allowed-tools: Bash(mkdir:*), Bash(cp:*), Bash(ls:*), Bash(cat:*)
+disable-model-invocation: true
 ---
 Create a new Browsertrix crawl config in the **current working directory**.
 
@@ -22,4 +24,4 @@ Arguments: `$ARGUMENTS` — first token is the config name, the rest is the seed
      the current dir at `/crawls/`).
 5. Show the final YAML and confirm with the user. Keep it minimal (house style).
 
-Do NOT launch the crawl — that's `/crawl <name>`.
+Do NOT launch the crawl — that's `/btrix:run <name>`.

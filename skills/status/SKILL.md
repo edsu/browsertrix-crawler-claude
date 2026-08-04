@@ -1,7 +1,9 @@
 ---
-description: Show progress of a running or finished crawl
+name: status
+description: Show progress of a running or finished Browsertrix crawl. Part of the btrix crawl console.
 argument-hint: <name>
 allowed-tools: Bash(bash *scripts/progress.sh*), Bash(grep:*), Bash(tail:*), Bash(ls:*)
+disable-model-invocation: true
 ---
 Give a short status summary for crawl `$1`.
 

@@ -1,7 +1,9 @@
 ---
-description: Launch a crawl for a config by name (runs in the background)
+name: run
+description: Launch a Browsertrix crawl for a config by name; runs in the background. Part of the btrix crawl console.
 argument-hint: <name>
 allowed-tools: Bash(bash *scripts/run.sh*), Bash(bash *scripts/progress.sh*), Bash(ls:*)
+disable-model-invocation: true
 ---
 Launch the Browsertrix crawl for config `$1` using this plugin's bundled runner.
 
@@ -15,12 +17,12 @@ Launch the Browsertrix crawl for config `$1` using this plugin's bundled runner.
    `bash "${CLAUDE_PLUGIN_ROOT}/scripts/progress.sh" $1`. Note that 1 worker +
    `pageExtraDelay` make it deliberately slow (polite / avoids bot mitigation).
 4. Tell the user how to watch it live:
-   - `/loop 2m /crawl-status $1` — a status line about every 2 minutes, or
+   - `/loop 2m /btrix:status $1` — a status line about every 2 minutes, or
    - the live screencast at http://localhost:9037.
 5. Because it's a tracked background task, you (Claude) will be **notified
    automatically when it finishes** — do not poll for it. When that completion
    notification arrives, announce that the crawl is done, run a brief review
-   (page counts + WACZ size — the `/crawl-review $1` checks), and suggest
-   `/crawl-view $1` to replay it.
+   (page counts + WACZ size — the `/btrix:review $1` checks), and suggest
+   `/btrix:view $1` to replay it.
 
 Requires Docker or Podman.

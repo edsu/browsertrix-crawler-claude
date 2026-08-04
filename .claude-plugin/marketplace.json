@@ -5,7 +5,7 @@
   },
   "plugins": [
     {
-      "name": "browsertrix-crawler-claude",
+      "name": "btrix",
       "source": "./",
       "description": "Create, configure, run, monitor, and review Browsertrix Crawler archives from Claude Code."
     }
