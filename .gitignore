@@ -1,0 +1,6 @@
+# Crawl artifacts, if you test the plugin from inside this repo.
+collections/
+profiles/
+*.wacz
+*.log
+.DS_Store

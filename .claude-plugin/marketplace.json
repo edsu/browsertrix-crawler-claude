@@ -1,0 +1,13 @@
+{
+  "name": "browsertrix-crawler-claude",
+  "owner": {
+    "name": "Ed Summers"
+  },
+  "plugins": [
+    {
+      "name": "browsertrix-crawler-claude",
+      "source": "./",
+      "description": "Create, configure, run, monitor, and review Browsertrix Crawler archives from Claude Code."
+    }
+  ]
+}
