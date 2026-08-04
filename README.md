@@ -55,7 +55,7 @@ an initial status line. From there:
 ## What's inside
 
 - **`skills/`** — the console commands (`new`, `run`, `status`, `review`, `view`,
-  `profile`, each namespaced as `/btrix:<name>`) plus **`browsertrix-behaviors`**,
+  `profile`, each namespaced as `/btrix:<name>`) plus **`behaviors`**,
   a skill for writing & debugging custom crawl behaviors (Load More, infinite
   scroll, feeding discovered links into the crawl) that surfaces automatically when
   relevant and ships a full crawler-options reference and a `waczserve.py`

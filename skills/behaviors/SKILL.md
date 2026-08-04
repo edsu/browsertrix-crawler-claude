@@ -1,5 +1,5 @@
 ---
-name: browsertrix-behaviors
+name: behaviors
 description: >-
   Write and debug Browsertrix Crawler custom behaviors — automating "Load
   More" / infinite scroll / expandable content, feeding behavior-discovered

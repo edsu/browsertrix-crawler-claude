@@ -4,14 +4,14 @@
 # Serves a finished crawl's WACZ over HTTP with Range + CORS support (so
 # ReplayWeb.page can stream it without downloading the whole file) and prints a
 # ready-to-open ReplayWeb.page URL. Reuses the bundled waczserve.py from the
-# browsertrix-behaviors skill. Runs in the foreground until stopped (Ctrl-C).
+# behaviors skill. Runs in the foreground until stopped (Ctrl-C).
 set -e
 
 name="$1"
 port="${2:-8087}"
 
 here="$(cd "$(dirname "$0")" && pwd)"
-serve="$here/../skills/browsertrix-behaviors/scripts/waczserve.py"
+serve="$here/../skills/behaviors/scripts/waczserve.py"
 
 dir="collections/$name"
 wacz="$dir/$name.wacz"

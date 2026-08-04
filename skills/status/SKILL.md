@@ -3,7 +3,7 @@ name: status
 description: Show progress of a running or finished Browsertrix crawl. Part of the btrix crawl console.
 argument-hint: <name>
 allowed-tools: Bash(bash *scripts/progress.sh*), Bash(grep:*), Bash(tail:*), Bash(ls:*)
-disable-model-invocation: true
+disable-model-invocation: false
 ---
 Give a short status summary for crawl `$1`.
 
@@ -13,7 +13,7 @@ Give a short status summary for crawl `$1`.
    `"Page possibly rate limited, retrying"` lines (anti-bot interstitial hits) and
    the most recent behavior / `crawlStatus` message.
 3. If it looks stalled or heavily rate-limited, remind the user of the mitigations
-   (raise `pageExtraDelay`, keep 1 worker) — see the **browsertrix-behaviors**
+   (raise `pageExtraDelay`, keep 1 worker) — see the **behaviors**
    skill §8.
 
 Keep it concise — a status blurb, not a deep dive.

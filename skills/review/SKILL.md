@@ -19,4 +19,4 @@ Review the finished crawl `$1` (in `./collections/$1/`) and report:
    `collections/$1/$1.wacz` onto https://replayweb.page). If pages came through as
    the interstitial, suggest a re-crawl with a higher `pageExtraDelay`.
 
-Use the **browsertrix-behaviors** skill's debugging playbook (§7–§8) for the how-to.
+Use the **behaviors** skill's debugging playbook (§7–§8) for the how-to.

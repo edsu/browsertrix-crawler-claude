@@ -17,7 +17,7 @@ Arguments: `$ARGUMENTS` — first token is the config name, the rest is the seed
 4. Ask what kind of site this is and set scope accordingly:
    - Static / simple pages → keep `scopeType: prefix`.
    - Content behind "Load More" / infinite scroll / clicking → a custom behavior is
-     needed. Use the **browsertrix-behaviors** skill to write one into
+     needed. Use the **behaviors** skill to write one into
      `config/behaviors/<name>.js`, and set `scopeType: page`, `extraHops: 0`,
      `alwaysAddBehaviorLinks: true`, and
      `customBehaviors: ["/crawls/config/behaviors/<name>.js"]` (the crawler mounts

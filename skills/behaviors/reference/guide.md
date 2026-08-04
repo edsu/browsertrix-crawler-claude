@@ -1,6 +1,6 @@
 # Writing & debugging Browsertrix custom behaviors — full guide
 
-The reference companion to the `browsertrix-behaviors` skill. A field guide to
+The reference companion to the `behaviors` skill. A field guide to
 writing [browsertrix-crawler] custom behaviors and, just as importantly,
 figuring out why they aren't doing what you expect. Corrections and additions
 welcome — keep it a living resource.
