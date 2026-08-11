@@ -1,6 +1,6 @@
 {
   "name": "btrix",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Create, configure, run, monitor, and review Browsertrix Crawler web archives from Claude Code — slash commands, a custom-behaviors skill, and the crawl scripts, all bundled. Requires Docker or Podman.",
   "author": {
     "name": "Ed Summers"

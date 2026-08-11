@@ -25,4 +25,10 @@ Launch the Browsertrix crawl for config `$1` using this plugin's bundled runner.
    (page counts + WACZ size — the `/btrix:review $1` checks), and suggest
    `/btrix:view $1` to replay it.
 
+Run both script commands above **bare — exactly as written**, with no pipe,
+redirect, `;`, `&&`, or command substitution attached. This plugin's PreToolUse
+hook auto-approves its own bundled scripts, but only when they are the whole
+command; chaining onto them is treated as a bypass attempt and falls through to
+a permission prompt. Post-process output in your reply, not in the shell.
+
 Requires Docker or Podman.
