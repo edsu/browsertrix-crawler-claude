@@ -74,11 +74,26 @@ an initial status line. From there:
 - **Permissions:** the plugin ships a `PreToolUse` hook
   (`hooks/hooks.json` → `scripts/approve-scripts.py`) that auto-approves Bash
   calls which invoke its *own* bundled scripts under `${CLAUDE_PLUGIN_ROOT}/scripts/`,
-  so the `btrix` commands don't prompt each run. It approves nothing else — a
-  command that merely mentions that path, or chains anything after the script
-  (`run.sh; …`), falls through to the normal permission prompt, and the hook
-  never denies. The scripts run Docker, which does what Docker does; install the
-  plugin only if you're comfortable with that.
+  **when the script is the whole command**. Chaining anything on
+  (`progress.sh …; df -h`, `… | tail -3`) is a permission bypass, so it is never
+  auto-approved — instead the hook *denies with guidance*, telling the caller the
+  bare form to use. That way an agent that drifts off the approvable path corrects
+  itself rather than interrupting you; on a status loop that interruption would
+  otherwise repeat every couple of minutes. Commands unrelated to this plugin are
+  left completely alone (no allow, no deny — normal permission flow).
+
+  If you genuinely want a pipeline around one of these scripts, run it yourself
+  from the prompt with a leading `!`.
+
+  Because the hook can only ever approve this plugin's own scripts, the scripts
+  are deliberately built to be *sufficient* — `progress.sh` prints pages, size
+  split into archive vs. browser profile, free space, the in-flight page, and
+  retry/failure counts in one shot, so `/btrix:status` never needs a `grep`, `du`,
+  or `df` alongside it. If you extend this plugin, prefer widening a bundled
+  script over teaching a skill to reach for a generic tool.
+
+  The scripts run Docker, which does what Docker does; install the plugin only if
+  you're comfortable with that.
 
 ## License
 
